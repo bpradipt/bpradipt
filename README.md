@@ -1,6 +1,10 @@
-Hi! I’m Pradipta Banerjee (he/him), and I currently work with Red Hat in the area of [sanboxed containers](https://www.redhat.com/en/openshift-sandboxed-containers) and [confidential containers](https://github.com/confidential-containers).
+Hi! I’m Pradipta Banerjee (he/him), and I currently work on the systems management and cloud integration stack for GPUs.
 
-I'm one of the project maintainers and Technical Steering Committee (TSC) members. One of my main responsibilities on the project is making it easier for end-users & developers to get started with confidential containers
+My work covers the software and infrastructure needed to manage GPUs in modern datacenters and cloud environments,
+spanning GPU management, hardware and software interfaces, and security.
+
+I'm one of the maintainers of the CNCF [Confidential Containers](https://confidentialcontainers.org/) project, which brings Confidential Computing (CC) to Kubernetes.
+I have helped organisations and startups adopt CC to improve their security posture, and I'm always happy to help folks understand and implement CC for their use cases.
 
 My strengths lie in being able to work on projects at scale and create new ways of doing things. I love writing about technology topics[[1](https://pradiptabanerjee.medium.com/),[2](https://www.linkedin.com/newsletters/hands-on-tech-6897405794963333121/)], and mentor early-stage startups and budding open source developers in my free time.
 
