@@ -1,27 +1,27 @@
-Hi! I’m Pradipta Banerjee (he/him), and I currently work on the systems management and cloud integration stack for GPUs.
+Hi! I’m Pradipta Banerjee (he/him). I'm one of the maintainers of the CNCF [Confidential Containers](https://confidentialcontainers.org/) project, which brings Confidential Computing (CC) to Kubernetes.
 
-My work covers the software and infrastructure needed to manage GPUs in modern datacenters and cloud environments,
-spanning GPU management, hardware and software interfaces, and security.
+I currently work on the systems management and cloud integration stack for GPUs. This covers the software and infrastructure needed to manage GPUs in modern datacenters and cloud environments, spanning GPU management, hardware and software interfaces, and security.
 
-I'm one of the maintainers of the CNCF [Confidential Containers](https://confidentialcontainers.org/) project, which brings Confidential Computing (CC) to Kubernetes.
 I have helped organisations and startups adopt CC to improve their security posture, and I'm always happy to help folks understand and implement CC for their use cases.
 
-My strengths lie in being able to work on projects at scale and create new ways of doing things. I love writing about technology topics[[1](https://pradiptabanerjee.medium.com/),[2](https://www.linkedin.com/newsletters/hands-on-tech-6897405794963333121/)], and mentor early-stage startups and budding open source developers in my free time.
+## Confidential Computing resources
 
-Outside work, I am involved with [Sevabrata](https://sevabrata.org/), an NGO focussing on financially and spiritually helping people with medical needs.
+- 📖 [Confidential Computing: A Practical Deep Dive](https://cc-book.github.io/cc-book/) - An open book on TEEs, remote attestation, confidential VMs and Confidential Containers, with hands-on labs.
+- [awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing) - A curated list of Confidential Computing resources.
+
+## Writing
+
+I love writing about technology topics:
+
+- [Bits, Bytes & Beyond](https://bpradipt.github.io/blogs/) - Hands-on posts on confidential computing, systems security and Kubernetes.
+- [Medium](https://pradiptabanerjee.medium.com/) - Articles on confidential computing, attestation, SoC security and sandboxing workloads in Kubernetes.
+
+## Outside work
+
+In my free time I mentor early-stage startups and budding open source developers. I am also involved with [Sevabrata](https://sevabrata.org/), an NGO focussing on financially and spiritually helping people with medical needs.
 
 I am blessed to have a caring and supportive spouse and two wonderful kids. My family is my strength.
 
-You can connect with me on [slack](https://slack.cncf.io/) (user: "bpradipt"), or you can schedule a 30-min slot on my [Calendly](https://calendly.com/bpradipt) page.
+## Get in touch
 
-
-## &#x1f4c8; GitHub Stats
-
-<p>
-<a href="https://github-stats-extended.vercel.app/api?username=bpradipt&show_icons=true&locale=en&count_private=true&hide_rank=false&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=dracula&show_icons=true&hide_border=true&show=reviews">
-<img style="margin-top:100px" width="40%" align="left" alt="Github stats" src="https://github-stats-extended.vercel.app/api?username=bpradipt&show_icons=true&locale=en&count_private=true&hide_rank=false&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=transparent&show_icons=true&hide_border=true&show=reviews" />
-</a>  
-<a href="https://github-readme-streak-stats.herokuapp.com/?user=bpradipt&theme=transparent&show_icons=true&hide_border=true">
-<img width="40%" align="right" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=bpradipt&theme=transparent&show_icons=true&hide_border=true" />
-</a><br />
-   <br />
+You can connect with me on the CNCF [Slack](https://slack.cncf.io/) (user: "bpradipt"), or you can schedule a 30-min slot on my [Calendly](https://calendly.com/bpradipt) page.
