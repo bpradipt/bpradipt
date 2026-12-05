@@ -1,4 +1,4 @@
-Hi! I’m Pradipta Banerjee (he/him). I'm one of the maintainers of the CNCF [Confidential Containers](https://confidentialcontainers.org/) project, which brings Confidential Computing (CC) to Kubernetes.
+Hi! I’m Pradipta. I'm one of the maintainers of the CNCF [Confidential Containers](https://confidentialcontainers.org/) project, which brings Confidential Computing (CC) to Kubernetes.
 
 I currently work on the systems management and cloud integration stack for GPUs. This covers the software and infrastructure needed to manage GPUs in modern datacenters and cloud environments, spanning GPU management, hardware and software interfaces, and security.
 
